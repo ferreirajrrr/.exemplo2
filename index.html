@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura & Associados | Consultoria e Advocacia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="navbar" class="glass-header">
+        <div class="logo">Aura <span>&</span> Associados</div>
+        <nav>
+            <a href="#atuacao">Áreas de Atuação</a>
+            <a href="#autoridade">Nossa Trajetória</a>
+            <a href="#contato">Fale Conosco</a>
+        </nav>
+        <a href="#contato" class="btn btn-outline">Solicitar Orçamento</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content reveal">
+            <h1>Sólidos conhecimentos para decisões seguras.</h1>
+            <p>Estratégia e segurança jurídica para proteger seu patrimônio e impulsionar seus negócios. Atendimento consultivo de alto padrão para líderes e empresas.</p>
+            <a href="#contato" class="btn btn-primary">Falar com um Especialista</a>
+        </div>
+    </section>
+
+    <section class="trust-bar">
+        <div class="trust-item reveal">
+            <span class="trust-number plus" data-target="15">0</span>
+            <span class="trust-label">Anos de Experiência</span>
+        </div>
+        <div class="trust-item reveal delay-1">
+            <span class="trust-number plus" data-target="500">0</span>
+            <span class="trust-label">Casos Resolvidos</span>
+        </div>
+        <div class="trust-item reveal delay-2">
+            <span class="trust-number percent" data-target="100">0</span>
+            <span class="trust-label">Sigilo e Ética</span>
+        </div>
+    </section>
+
+    <section id="atuacao" class="section-padding relative-section">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        
+        <div class="container relative-z">
+            <div class="section-header reveal">
+                <h2>Especialidades</h2>
+                <p>Foco absoluto em resultados corporativos e gestão patrimonial.</p>
+            </div>
+            <div class="grid">
+                <div class="service-card glass-card reveal">
+                    <h3>Direito Empresarial</h3>
+                    <p>Assessoria completa em contratos, fusões, aquisições e estruturação societária para garantir o crescimento seguro da sua empresa.</p>
+                </div>
+                <div class="service-card glass-card reveal delay-1">
+                    <h3>Consultoria Financeira</h3>
+                    <p>Análise de riscos, reestruturação de passivos e planejamento estratégico para otimizar os recursos do seu negócio.</p>
+                </div>
+                <div class="service-card glass-card reveal delay-2">
+                    <h3>Planejamento Sucessório</h3>
+                    <p>Proteção do patrimônio familiar com estratégias legais avançadas, garantindo uma transição pacífica e eficiente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="autoridade" class="section-padding split-section">
+        <div class="split-image reveal" style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32b7?q=80&w=1000&auto=format&fit=crop');"></div>
+        <div class="split-content reveal delay-1">
+            <h2>Construindo relações de longo prazo baseadas em resultados.</h2>
+            <p>Acreditamos que a verdadeira consultoria vai além de apagar incêndios. Nosso papel é antecipar cenários e blindar nossos clientes contra instabilidades do mercado.</p>
+            <p>Com atuação nacional, nossa equipe multidisciplinar combina profundo rigor técnico com uma visão prática de negócios.</p>
+        </div>
+    </section>
+
+    <section id="contato" class="section-padding bg-dark relative-section">
+        <div class="blob blob-dark"></div>
+        
+        <div class="container contact-container relative-z">
+            <div class="contact-text reveal">
+                <h2>Agende uma análise preliminar</h2>
+                <p>Preencha o formulário para que um de nossos sócios avalie sua demanda com total confidencialidade.</p>
+            </div>
+            <div class="contact-form-wrapper glass-dark reveal delay-1">
+                <form id="leadForm">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" required class="glass-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo</label>
+                        <input type="email" id="email" required class="glass-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="interesse">Área de Interesse</label>
+                        <select id="interesse" required class="glass-input">
+                            <option value="" style="color: #000;">Selecione...</option>
+                            <option value="empresarial" style="color: #000;">Direito Empresarial</option>
+                            <option value="financeiro" style="color: #000;">Consultoria Financeira</option>
+                            <option value="sucessorio" style="color: #000;">Planejamento Sucessório</option>
+                            <option value="outros" style="color: #000;">Outros assuntos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-full">Solicitar Contato</button>
+                    </div>
+                </form>
+                <div id="successMessage" class="feedback-msg hidden">
+                    Solicitação enviada com sucesso. Nossa equipe entrará em contato em até 24 horas.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Aura & Associados. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
